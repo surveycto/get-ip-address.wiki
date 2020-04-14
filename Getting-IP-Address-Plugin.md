@@ -1,4 +1,3 @@
-# **Getting IP Address Plugin**
 This plugin provides the ability to collect the IP Address from which a webform submission is being received (although it should work in the SurveyCTO Collect app too). It collects the public IP address and should only be included if your project needs to collect IP addresses.
 ## Why collect IP Addresses?
 Collecting the IP address gives a general sense of the number of submissions being received from the same source.
