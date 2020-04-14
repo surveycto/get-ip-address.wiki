@@ -7,7 +7,7 @@ The IP address can not necessarily be traced to an individual person, but to a d
 1. Several individuals took the survey from within the same network
 1. The same person filled in the form multiple times
 
-As such IP addresses should be used as an approximate value for uniqueness. If you happen to have a list of specific respondents to get feedback from, there are better ways of dealing with the requirement of uniqueness. , Consider using the [caseid](https://docs.surveycto.com/02-designing-forms/01-core-concepts/03y.field-types-caseid.html) field in your form designs and [custom links to pass information to forms](https://docs.surveycto.com/03-collecting-data/02-web-data-collection/03.custom-urls.html).
+As such IP addresses should be used as an approximate value for uniqueness. If you happen to have a list of specific respondents to get feedback from, there are better ways of dealing with the requirement of uniqueness. Consider using the [caseid](https://docs.surveycto.com/02-designing-forms/01-core-concepts/03y.field-types-caseid.html) field in your form designs and [custom links to pass information to forms](https://docs.surveycto.com/03-collecting-data/02-web-data-collection/03.custom-urls.html).
 ## Security Considerations
 Another consideration is security. There are different viewpoints and legal positions as to whether IP addresses could be considered PII (Personally Identifiable Information) and careful thought must be given as to how this is used. As such, it may be necessary as part of the consent process to ask the client for permission to collect their IP address, clearly explaining the intended purposes for collecting it and potentially skipping collection if they refuse.
 
