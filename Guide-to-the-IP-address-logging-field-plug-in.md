@@ -16,6 +16,8 @@ Because of how existing field plug-in support works, field plug-ins operate only
 
 For this reason, in order to collect an IP address, the field that uses the get-ip-address field plug-in must remain on screen for long enough to record the IP address. This will be indicated by a spinner (shown below) and will automatically move to the next screen once the IP address has been recorded. 
 
+![Spinner Image](https://github.com/surveycto/get-ip-address/blob/master/extras/spinner.png)
+
 
 ## Security Considerations
 Another consideration is security. There are different viewpoints and legal positions as to whether IP addresses could be considered PII (Personally Identifiable Information) and careful thought must be given as to how this is used. As such, it may be necessary as part of the consent process to ask the client for permission to collect their IP address, clearly explaining the intended purposes for collecting it and potentially skipping collection if they refuse.
